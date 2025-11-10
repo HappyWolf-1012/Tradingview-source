@@ -1,0 +1,12 @@
+{
+    "currency": "USD",
+    "description": [
+        "Ethereum"
+    ],
+    "pricescale": [
+        1
+    ],
+    "symbol": [
+        "ETH"
+    ]
+}
